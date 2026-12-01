@@ -132,6 +132,9 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
 .rv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
 .rv .fs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
 .rv.off{opacity:.5}
+.rvbar{position:sticky;bottom:0;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 14px;box-shadow:0 -10px 24px rgba(3,6,20,.45)}
+.rvbar .btn{flex:none}
+.num.nc{color:var(--mute)}
 .rv input[type=checkbox]{width:22px;height:22px;margin-top:10px;accent-color:var(--acc)}
 .warn{font-size:13px;color:var(--acc)}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(100px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:30;display:flex;gap:14px;align-items:center;font-weight:500;max-width:calc(100% - 32px)}

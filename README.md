@@ -7,6 +7,7 @@ App de finanças pessoais que roda no navegador e pode ser instalado na tela ini
 - Cartões com dia de fechamento e vencimento, compras parceladas, faturas abertas, fechadas, vencidas e pagas
 - Importação de faturas e extratos: CSV e OFX lidos no aparelho; PDF e fotos lidos pela API do Claude com a chave do usuário (Ajustes)
 - Relatórios: categorias, locais, formas de pagamento, origem das receitas, evolução de 6 meses
+- "Transferência entre contas" (Pix entre as pessoas da casa ou entre contas próprias) e "Investimentos" (aplicação e resgate) ficam registrados, mas não contam como receita nem gasto; estornos no cartão abatem o gasto em vez de virar receita
 - Backup e restauração em JSON, exportação em CSV
 
 ## Publicar
